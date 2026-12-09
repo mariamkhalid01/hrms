@@ -1,4 +1,8 @@
-# HR Process Mining and Improvement Platform
+<img src="assets/readme-studio.svg" width="100%" alt="HR Process Mining — project banner" />
+
+# HR Process Mining
+
+[Run locally](#run-locally) · [Technical documentation](docs/README.md) · [Verification](#verification-commands)
 
 The HR Process Mining and Improvement Platform helps analysts understand how work moves through HR processes. Upload an event log, map its columns, validate the data, and explore evidence-based process insights in one workspace.
 
@@ -308,3 +312,7 @@ Case detail uses the opaque `id` returned by the case list, not the raw source `
 The upload mapping screen includes **Case completion interpretation (optional)**. Select a source column describing the whole case and assign its values to finished, still open or cancelled groups. No meaning is guessed. Finished means closed, including unsuccessful decisions if you explicitly assign them; it does not imply success. Event Status remains separate. Missing, conflicting and unrecognized outcomes stay unknown.
 
 The separately documented development fixture in `outputs/synthetic_hr_dataset_v2` is uploaded manually. Its `README.md`, assessment, dictionary, methodology and validation report explain the targeted consistency repairs and real application tests. The original release is preserved. Neither fixture is loaded on startup or used as a default dataset.
+
+---
+
+Part of [Mariam Khalid's project studio](https://github.com/mariamkhalid01).
